@@ -62,6 +62,12 @@ Scenes from the game as it is today, in Portuguese for now. The merchant does th
 </tr>
 </table>
 
+How the ring works, on one page:
+
+<p align="center">
+  <img src="fotos/ring.png" alt="A pencil sketch of the combat ring: a pointer spins clockwise and speeds up every second. White sections are yours and come from the items in your bag; pressing on one hits. A small gold slice in the middle of a white section is the perfect core, as wide as your luck, for double damage. Red sections are the enemy; pressing on one dodges, letting it pass gets you hit. Each hit in a row adds 10% damage, up to ten, and missing on the empty ring drops the combo back to zero." width="100%">
+</p>
+
 ## One run
 
 Go down, come back up or get dragged up, and go deeper next time. The gold, the bag and the heroes stay. The floor, the relics and the torch don't.
@@ -70,9 +76,21 @@ Go down, come back up or get dragged up, and go deeper next time. The gold, the 
   <img src="fotos/one-run.png" alt="A dungeon map drawn on parchment: the shop, sell the loot and buy gear. The mirror, pick a hero and pack the bag. The hatch, down to floor 1 or a shortcut. The descent, ring fights, chests, bonfires and bosses. Then two corridors: you climb out with everything and a bonus, or you fall and Zé drags you up and keeps your priciest item. Both lead back to the shop, again and deeper." width="100%">
 </p>
 
+What comes back up with you, and what gets better the deeper you have been:
+
+<p align="center">
+  <img src="fotos/progression.png" alt="A pencil sketch of what carries over between runs. Keeps: the gold, each hero's bag, unlocked heroes, ranks, boss shortcuts, the merchant's stock and the bestiary. Loses, crossed out: the floor, the relics, the run's level, the hearts and the torch. A staircase of skills at levels 1, 3, 5 and 7, learned sooner by veterans and legends. Three ranks, rookie, veteran after the Bishop on floor 3 and legend after the Gorgon on floor 6, each with one more heart. The hatch opens shortcuts to floors 4, 7 and 10 when you beat bosses, and the merchant's stock grows in five steps the deeper you have gone." width="100%">
+</p>
+
 ## The crew
 
 Six heroes wait in the mirror. Each one learns four skills on the way down.
+
+How Sir Cecília was put together, from the first sketch to her three ranks:
+
+<p align="center">
+  <img src="fotos/knight.png" alt="Sir Cecília pasted on a dark drawing canvas with pencil notes: the red plume makes her silhouette read at 250 pixels, two orange braids and chunky shapes with no thin lines for a 32 color palette, a big yellow sun for the Holy affinity and her level 7 skill Sun's Judgment, a dented wooden shield for Shield Up at level 3, and armor three sizes too big for a very overconfident rookie. Her ranks: the veteran has stone snakes for a plume, a scar, a silver mirror and a steel sun shield; the legend has gold suns on the steel, a kelp crown, a teal cape, an hourglass and a greatsword. A second pose for the counter shows her haggling with an empty purse." width="100%">
+</p>
 
 <table>
 <tr>
@@ -86,6 +104,12 @@ Six heroes wait in the mirror. Each one learns four skills on the way down.
 <td align="center" valign="top"><img src="fotos/crew-ze.png" alt="Zé, a goblin scavenger in a long yellow coat carrying a sack, a shovel and a candle on his hat." height="260"><br><b>Zé</b><br><sub>the scavenger · a shovel to the face</sub></td>
 </tr>
 </table>
+
+The rest of them, one line each:
+
+<p align="center">
+  <img src="fotos/crew-sketch.png" alt="Pencil notes under the five other heroes. Bruto the barbarian: Fury, plus 1 damage for every heart lost. Lia the thief: chests never have traps for her. Brother Bento the cleric: potions heal 50% more. Ossilda the necromancer: every kill heals half a heart. Zé the scavenger: the biggest bag, 6 by 5, and he drags you up when you fall." width="100%">
+</p>
 
 ## Status
 
