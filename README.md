@@ -8,7 +8,7 @@
   <p align="center">
     <b>A dungeon crawler that starts at the counter.</b>
     <br />
-    You run the shop at the mouth of the dungeon. They go down. You find out who comes back.
+    Pick a hero, pack the bag and go down the hatch. When you fall, the merchant is waiting.
   </p>
 
   <p align="center">
@@ -18,7 +18,7 @@
   </p>
 
   <p align="center">
-    <a href="#what-it-is">What it is</a> · <a href="#from-the-counter-to-the-bottom">Scenes</a> · <a href="#a-day-at-the-shop">A day at the shop</a> · <a href="#the-crew">The crew</a> · <a href="#status">Status</a>
+    <a href="#what-it-is">What it is</a> · <a href="#from-the-counter-to-the-bottom">Scenes</a> · <a href="#one-run">One run</a> · <a href="#the-crew">The crew</a> · <a href="#status">Status</a>
   </p>
 </div>
 
@@ -31,15 +31,13 @@
 
 ## What it is
 
-You are the merchant. Your shop sits at the mouth of a dungeon, and every adventurer stops at your counter before going down. They think you are a wizard, because the items seem to appear out of nowhere. You let them think so. Wizards charge more.
+You are on the customer's side of the counter. Pick an adventurer in the merchant's mirror, pack whatever fits in the bag and go down the hatch in his shop floor: ten dungeons in first person, one floor at a time. When you fall, Zé drags you back up and the merchant charges for the rescue. Then you sell what you brought, buy what you need and go down again, deeper.
 
-Each customer tells you where they are going, in their own way, and you decide what to sell them and for how much. Days later they come back with loot, debts, gratitude or a grudge. Or someone else comes back with their things.
-
-- **Read the customer.** Their class, their wounds, their gear and the floor they are heading to tell you what they need. Nobody tells you what is going to kill them.
-- **Profit against survival.** Charging a lot pays today. A customer who can't afford the right potion doesn't come back tomorrow.
-- **The counter is the shop.** Items are objects on the counter and the shelf. Appraising, enchanting and wrapping are gestures, not menus.
-- **Every sale comes back.** What you sold decides how they return, and the shop's fame is the sum of those returns.
-- **Not everyone is a customer.** A mimic wants the most expensive thing on the counter. A thief pockets an item when you turn to the shelf. Unmask them before they reach the door.
+- **The ring.** Combat is one ring, one pointer and one button. Your items open white sections, enemies open red ones. Hit yours, dodge theirs. Missing breaks the combo, and the pointer keeps speeding up.
+- **The bag is a resource.** Every item has a shape and a place on the ring. What you carry decides how you fight, and what you can bring back up.
+- **Hearts don't come back on their own.** Only potions, food, bonfires and altars heal. The torch burns with every step, and the dark is dangerous for real.
+- **The merchant always wins.** He pays half for your loot, haggling on the ring moves the price, and his stock gets better the deeper you have been.
+- **There is a reason to go back.** Heroes rank up from rookie to legend, bosses open shortcuts, and the merchant's partner is asleep at the bottom, a hundred years in debt.
 
 ## From the counter to the bottom
 
@@ -64,28 +62,28 @@ Scenes from the game as it is today, in Portuguese for now. The merchant does th
 </tr>
 </table>
 
-## A day at the shop
+## One run
 
-Every customer is a run you never see. You only see who comes back, and what they bring.
+Go down, come back up or get dragged up, and go deeper next time. The gold, the bag and the heroes stay. The floor, the relics and the torch don't.
 
 <p align="center">
-  <img src="fotos/a-day-at-the-shop.png" alt="A dungeon map drawn on parchment: Morning, the shop opens. A customer, read where they go. The deal, sell, haggle, cheat or unmask a mimic. The descent, they go down with what you sold. Then two corridors: they come back with loot, debts and a story, or they don't and someone else brings their loot to sell. Both lead to the next morning." width="100%">
+  <img src="fotos/one-run.png" alt="A dungeon map drawn on parchment: the shop, sell the loot and buy gear. The mirror, pick a hero and pack the bag. The hatch, down to floor 1 or a shortcut. The descent, ring fights, chests, bonfires and bosses. Then two corridors: you climb out with everything and a bonus, or you fall and Zé drags you up and keeps your priciest item. Both lead back to the shop, again and deeper." width="100%">
 </p>
 
 ## The crew
 
-They stop at your counter before going down. Some of them come back.
+Six heroes wait in the mirror. Each one learns four skills on the way down.
 
 <table>
 <tr>
-<td width="33%" align="center" valign="top"><img src="fotos/crew-cecilia.png" alt="Sir Cecília, a cheerful young knight with red braids, a plumed helmet and a sun on her tabard." height="260"><br><b>Sir Cecília</b><br><sub>the knight. thinks you're a wizard</sub></td>
-<td width="33%" align="center" valign="top"><img src="fotos/crew-bruto.png" alt="Bruto, a huge blond barbarian with blue war paint and a tooth necklace." height="260"><br><b>Bruto</b><br><sub>the barbarian. pays in coins and dents</sub></td>
-<td width="33%" align="center" valign="top"><img src="fotos/crew-lia.png" alt="Lia, a grinning thief in a patched purple hood with a red scarf and a coin purse." height="260"><br><b>Lia</b><br><sub>the thief. watch the counter</sub></td>
+<td width="33%" align="center" valign="top"><img src="fotos/crew-cecilia.png" alt="Sir Cecília, a cheerful young knight with red braids, a plumed helmet and a sun on her tabard." height="260"><br><b>Sir Cecília</b><br><sub>the knight · charge, shield up, sun's judgment</sub></td>
+<td width="33%" align="center" valign="top"><img src="fotos/crew-bruto.png" alt="Bruto, a huge blond barbarian with blue war paint and a tooth necklace." height="260"><br><b>Bruto</b><br><sub>the barbarian · bash, roar, whirlwind</sub></td>
+<td width="33%" align="center" valign="top"><img src="fotos/crew-lia.png" alt="Lia, a grinning thief in a patched purple hood with a red scarf and a coin purse." height="260"><br><b>Lia</b><br><sub>the thief · poisoned blade, vanish, a thousand cuts</sub></td>
 </tr>
 <tr>
-<td align="center" valign="top"><img src="fotos/crew-bento.png" alt="Brother Bento, a worried round monk in a pale robe hugging a holy book." height="260"><br><b>Brother Bento</b><br><sub>the cleric. prays before he haggles</sub></td>
-<td align="center" valign="top"><img src="fotos/crew-ossilda.png" alt="Ossilda, a pale necromancer with long dark hair holding a skull book and a bird skull." height="260"><br><b>Ossilda</b><br><sub>the necromancer. buys bones in bulk</sub></td>
-<td align="center" valign="top"><img src="fotos/crew-ze.png" alt="Zé, a goblin scavenger in a long yellow coat carrying a sack, a shovel and a candle on his hat." height="260"><br><b>Zé</b><br><sub>the scavenger. sells what the others left behind</sub></td>
+<td align="center" valign="top"><img src="fotos/crew-bento.png" alt="Brother Bento, a worried round monk in a pale robe hugging a holy book." height="260"><br><b>Brother Bento</b><br><sub>the cleric · blessing, holy fire, miracle</sub></td>
+<td align="center" valign="top"><img src="fotos/crew-ossilda.png" alt="Ossilda, a pale necromancer with long dark hair holding a skull book and a bird skull." height="260"><br><b>Ossilda</b><br><sub>the necromancer · life drain, plague cloud, raise the dead</sub></td>
+<td align="center" valign="top"><img src="fotos/crew-ze.png" alt="Zé, a goblin scavenger in a long yellow coat carrying a sack, a shovel and a candle on his hat." height="260"><br><b>Zé</b><br><sub>the scavenger · a shovel to the face</sub></td>
 </tr>
 </table>
 
