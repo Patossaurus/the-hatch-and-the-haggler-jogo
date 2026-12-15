@@ -92,19 +92,6 @@ How Sir Cecília was put together, from the first sketch to her three ranks:
   <img src="fotos/knight.png" alt="Sir Cecília pasted on a dark drawing canvas with pencil notes: the red plume makes her silhouette read at 250 pixels, two orange braids and chunky shapes with no thin lines for a 32 color palette, a big yellow sun for the Holy affinity and her level 7 skill Sun's Judgment, a dented wooden shield for Shield Up at level 3, and armor three sizes too big for a very overconfident rookie. Her ranks: the veteran has stone snakes for a plume, a scar, a silver mirror and a steel sun shield; the legend has gold suns on the steel, a kelp crown, a teal cape, an hourglass and a greatsword. A second pose for the counter shows her haggling with an empty purse." width="100%">
 </p>
 
-<table>
-<tr>
-<td width="33%" align="center" valign="top"><img src="fotos/crew-cecilia.png" alt="Sir Cecília, a cheerful young knight with red braids, a plumed helmet and a sun on her tabard." height="260"><br><b>Sir Cecília</b><br><sub>the knight · charge, shield up, sun's judgment</sub></td>
-<td width="33%" align="center" valign="top"><img src="fotos/crew-bruto.png" alt="Bruto, a huge blond barbarian with blue war paint and a tooth necklace." height="260"><br><b>Bruto</b><br><sub>the barbarian · bash, roar, whirlwind</sub></td>
-<td width="33%" align="center" valign="top"><img src="fotos/crew-lia.png" alt="Lia, a grinning thief in a patched purple hood with a red scarf and a coin purse." height="260"><br><b>Lia</b><br><sub>the thief · poisoned blade, vanish, a thousand cuts</sub></td>
-</tr>
-<tr>
-<td align="center" valign="top"><img src="fotos/crew-bento.png" alt="Brother Bento, a worried round monk in a pale robe hugging a holy book." height="260"><br><b>Brother Bento</b><br><sub>the cleric · blessing, holy fire, miracle</sub></td>
-<td align="center" valign="top"><img src="fotos/crew-ossilda.png" alt="Ossilda, a pale necromancer with long dark hair holding a skull book and a bird skull." height="260"><br><b>Ossilda</b><br><sub>the necromancer · life drain, plague cloud, raise the dead</sub></td>
-<td align="center" valign="top"><img src="fotos/crew-ze.png" alt="Zé, a goblin scavenger in a long yellow coat carrying a sack, a shovel and a candle on his hat." height="260"><br><b>Zé</b><br><sub>the scavenger · a shovel to the face</sub></td>
-</tr>
-</table>
-
 The rest of them, one line each:
 
 <p align="center">
