@@ -43,18 +43,24 @@ Each customer tells you where they are going, in their own way, and you decide w
 
 ## From the counter to the bottom
 
+Scenes from the game as it is today, in Portuguese for now. The merchant does the talking.
+
 <table>
 <tr>
-<td width="50%" valign="top"><img src="fotos/01-the-shop.gif" alt="A crooked wooden shop built into the stone arch at the mouth of a dungeon, with a lantern and mist rolling out of the dark."><br>The shop opens at the mouth of the dungeon. It has been there longer than it should.</td>
-<td width="50%" valign="top"><img src="fotos/02-going-down.gif" alt="A young knight with a red plume holds up a torch on a narrow staircase while hands reach out from the walls."><br>They buy a torch and go down. The torch is the first thing you sold them.</td>
+<td width="50%" valign="top"><img src="fotos/01-the-counter.jpg" alt="The shop counter: the hooded merchant behind the hero backpack grid, the shop window and a table of rarity chances, with an item card open."><br><b>The counter.</b> I pay half for what you drag up. Haggle on the ring and I might pay more.</td>
+<td width="50%" valign="top"><img src="fotos/02-the-mirror.jpg" alt="The mirror: Sir Cecília in a gilded frame next to her sheet with stats, affinities and four skills."><br><b>The mirror.</b> Pick who goes down: stats, affinities, four skills. I only sell to the living.</td>
 </tr>
 <tr>
-<td valign="top"><img src="fotos/03-the-ring.gif" alt="The knight trades blows with a skeleton warrior among bones and melted candles."><br>Down there it all comes down to timing.</td>
-<td valign="top"><img src="fotos/04-not-a-chest.gif" alt="A treasure chest opens a mouth full of teeth on top of a hulking mimic, and the knight dives out of the way."><br>Not every chest is a chest. Not every customer is a customer.</td>
+<td valign="top"><img src="fotos/03-the-ring.gif" alt="First-person ring combat against a skeleton guard: a pointer spins around a ring with white and red sections, and hits pop big numbers."><br><b>The ring.</b> One button. Hit your sections, dodge theirs, keep the combo going.</td>
+<td valign="top"><img src="fotos/04-the-chest.gif" alt="A golden chest in a torch-lit corridor bursts open in light and reveals a legendary find."><br><b>Chests.</b> The legendary ones glow. What is inside ends up on my counter anyway.</td>
 </tr>
 <tr>
-<td valign="top"><img src="fotos/05-the-gorgon.gif" alt="The knight raises a shield against the green stare of a gorgon in a flooded hall."><br>A wooden shield against the gorgon? She'll look. They all look.</td>
-<td valign="top"><img src="fotos/06-the-door.gif" alt="The knight walks toward a huge glowing door carved with runes at the bottom of the dungeon."><br>Someone is asleep at the bottom. He wants his watch back.</td>
+<td valign="top"><img src="fotos/05-the-backpack.jpg" alt="The backpack grid in the dungeon, next to the relics found on this run."><br><b>The backpack.</b> Space is a resource. What stays, what goes?</td>
+<td valign="top"><img src="fotos/06-the-torch.jpg" alt="A torch-lit corridor with a warning that the torch has 6 of 100 light left and no spare."><br><b>The torch.</b> Every step costs light. I sell torches. Pure coincidence.</td>
+</tr>
+<tr>
+<td valign="top"><img src="fotos/07-he-comes-down.jpg" alt="The hooded merchant appears in a dungeon corridor, lantern in hand, with keys, a padlock and a pocket watch on his coat."><br><b>I go down too, sometimes.</b> Dungeon prices.</td>
+<td valign="top"><img src="fotos/08-you-fell.gif" alt="The hero is hit by a wax monster, the camera falls to the floor, the torch rolls away and the screen goes dark."><br><b>You fell.</b> Zé drags you back to my counter and keeps the priciest thing you had.</td>
 </tr>
 </table>
 
