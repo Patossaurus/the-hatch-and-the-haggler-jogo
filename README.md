@@ -73,7 +73,7 @@ How the ring works, on one page:
 Go down, come back up or get dragged up, and go deeper next time. The gold, the bag and the heroes stay. The floor, the relics and the torch don't.
 
 <p align="center">
-  <img src="fotos/one-run.png" alt="A dungeon map drawn on parchment: the shop, sell the loot and buy gear. The mirror, pick a hero and pack the bag. The hatch, down to floor 1 or a shortcut. The descent, ring fights, chests, bonfires and bosses. Then two corridors: you climb out with everything and a bonus, or you fall and Zé drags you up and keeps your priciest item. Both lead back to the shop, again and deeper." width="100%">
+  <img src="fotos/one-run.png" alt="A pencil sketch of one run with sprites from the game. 1, the shop: the hooded merchant, sell the loot, buy gear, hear the tip. 2, the mirror: Sir Cecília in an oval frame, pick a hero and pack the bag. 3, the hatch: floor 1 or a shortcut to floor 4, 7 or 10. 4, the descent: a skeleton, a goblin and the Bishop as the boss, with ring fights, chests, bonfires and bosses. 5, climb the rope and come back with everything plus a bonus, or fall and Zé drags you back up and keeps your priciest item. Both paths lead back to the shop, again and deeper. Keeps: gold, bags, heroes, ranks, shortcuts and the merchant's stock. Loses, crossed out: the floor, the relics, the level, the hearts and the torch." width="100%">
 </p>
 
 What comes back up with you, and what gets better the deeper you have been:
